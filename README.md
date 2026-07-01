@@ -15,7 +15,7 @@ Curve CSV Exporter Pro for Blender
 Blender 3.0+
 
 📦 Установка
-Скачайте последнюю версию Curve.py из раздела Releases.
+Скачайте последнюю версию curve_csv_exporter_pro.py из раздела [Releases](https://github.com/KUSTVRNIY/CurveCSVExporterPro/releases/tag/Addon).
 Откройте Blender.
 Перейдите в Edit -> Preferences -> Add-ons.
 Нажмите Install..., выберите скачанный файл и нажмите Install Add-on.
